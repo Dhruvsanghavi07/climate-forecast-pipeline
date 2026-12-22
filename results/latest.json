@@ -1,0 +1,19 @@
+{
+  "run_id": 1,
+  "rows_upserted": 2943,
+  "last_month": "2026-10",
+  "model": "trend_fourier",
+  "mae_1_12": 0.56,
+  "mae_13_24": 0.61,
+  "interval_coverage_heldout": 0.854,
+  "c_per_doubling": 2.76,
+  "warming_r2": 0.929,
+  "next_12_months": {
+    "month": "2027-10",
+    "yhat": 430.00458597989905,
+    "lo80": 429.0664816530136,
+    "hi80": 430.94269030678447
+  },
+  "seconds": 6.4,
+  "report": "site/index.html"
+}
